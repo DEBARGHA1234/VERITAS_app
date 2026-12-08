@@ -1,0 +1,41 @@
+{
+  "name": "veritas-console",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build && node -e \"require('fs').cpSync('.next/static','.next/standalone/.next/static',{recursive:true})\"",
+    "start": "node .next/standalone/server.js",
+    "hash-password": "node scripts/hash-password.mjs",
+    "check": "tsc --noEmit && eslint . && jscpd src --threshold 3 && knip && vitest run"
+  },
+  "dependencies": {
+    "@octokit/rest": "^22.0.1",
+    "@radix-ui/react-alert-dialog": "^1.2.4",
+    "better-sqlite3": "^13.2.0",
+    "lucide-react": "^1.88.0",
+    "next": "^16.5.1",
+    "parse-diff": "^0.14.0",
+    "picomatch": "^4.0.7",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "sonner": "^2.0.8",
+    "yaml": "^2.9.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.1",
+    "jscpd": "^5.4.3",
+    "knip": "^6.53.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

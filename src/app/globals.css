@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --plum: #36174D;
+  --pink: #FF4778;
+  --lav: #F3EFFE;
+  --purple: #6F36BC;
+  --border-plum: rgba(54, 23, 77, 0.12);
+  --muted-plum: rgba(54, 23, 77, 0.65);
+}
+
+@theme inline {
+  --color-plum: var(--plum);
+  --color-pink: var(--pink);
+  --color-lav: var(--lav);
+  --color-purple: var(--purple);
+  --color-border-plum: var(--border-plum);
+  --color-muted-plum: var(--muted-plum);
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--lav);
+  color: var(--plum);
+  font-family: var(--font-sans);
+}
+
+*:focus-visible {
+  outline: 2px solid var(--pink);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  aside, nav, button, .no-print {
+    display: none !important;
+  }
+  body, main {
+    background: #ffffff !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+}

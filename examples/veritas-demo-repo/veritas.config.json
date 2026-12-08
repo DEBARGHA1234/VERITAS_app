@@ -1,0 +1,5 @@
+{
+  "probe": { "command": ["node", "veritas/probe.js"], "timeoutSec": 30 },
+  "runtime": { "command": ["node", "veritas/serve.js"], "timeoutSec": 10 }
+}
+

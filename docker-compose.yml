@@ -1,0 +1,14 @@
+services:
+  veritas:
+    build: .
+    ports:
+      - "3000:3000"
+    env_file:
+      - .env
+    volumes:
+      - veritas_data:/data
+    restart: unless-stopped
+
+volumes:
+  veritas_data:
+

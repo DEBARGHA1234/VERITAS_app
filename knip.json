@@ -1,0 +1,8 @@
+{
+  "$schema": "https://unpkg.com/knip@5/schema.json",
+  "entry": [
+    "examples/veritas-demo-repo/veritas/probe.js",
+    "examples/veritas-demo-repo/veritas/serve.js"
+  ]
+}
+
